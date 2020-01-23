@@ -1,8 +1,10 @@
 ## 23 jan 2020
 ### Vad har jag gjort idag?
-Idag har jag fortsatt att med att göra mitt logga in system men även registreringen. 
+Idag har jag fortsatt att med att göra mitt logga in system men även registreringen. Har haft en massor problem som jag inte har lyckas lösa till exempel att en sak som fungerade förra veckan var att använda min att mig av password = params["password"] mm. Så när jag skriver p "password är #{password}" så är den tom. Detta gör att min registrering inte fungerar. Har även försökt att göra felmeddelande då man skriver in bland annat fel lösenord vilket även detta inte fungerar. Har inte riktigt börjat med mitt ER diagram än      
 ### Vad hade jag för problem?
+Redan nämnt tidigare man hade massor problem med inloggning och registrering samt felmeddelande.  
 ### Nästa vecka?
+Börja med ER diagram samt försöka lösa alla problem som jag har haft. 
 
 
 ## 17 jan 2020
