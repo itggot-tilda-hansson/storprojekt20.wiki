@@ -1,5 +1,11 @@
+## 23 jan 2020
+### Vad har jag gjort idag?
+Idag har jag fortsatt att med att göra mitt logga in system men även registreringen. 
+### Vad hade jag för problem?
+### Nästa vecka?
 
-## 17 feb 2020
+
+## 17 jan 2020
 ### Vad har jag gjort idag?
 Idag har jag börjat med mitt projekt och kommit på lite olika idéer. Tillslut kom jag på att jag skulle göra en sida för musik och artister där man kan vara utloggad och se alla artister och så kan man vara inloggad där man kan skapa sina topp fem artister. Började idag med all göra ett registrerings sida och att det läggs in i en databas.
 ### Vad hade jag för problem? 
