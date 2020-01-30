@@ -1,3 +1,11 @@
+## 30 jan 2020
+### Vad har jag gjort idag?
+Idag har jag gjort färdigt mitt registrerings system men även börjat med ER diagram och lägga in artister i min databas. 
+### Vad har jag haft för problem?
+Har haft problem med att två av mina formulär då det både finns registrering och login på samma slim sida och att när jag skulle registrera en användare blev användarnamn tomt och lösenordet tomt medans mitt confirm_password är det lösenordet som jag skrev in. Min slim fil trodde då att detta var ett och samma formulär och därmed det toma ruterna vid login blev mitt användarnamn och lösenord. Detta problem löstes genom att ta bort < och /> vid forms. 
+### Vad ska jag göra nästa vecka?
+Försöka göra färdigt login system men även fortsätta med att lägga in artister till min databas.     
+
 ## 23 jan 2020
 ### Vad har jag gjort idag?
 Idag har jag fortsatt att med att göra mitt logga in system men även registreringen. Har haft en massor problem som jag inte har lyckas lösa till exempel att en sak som fungerade förra veckan var att använda min att mig av password = params["password"] mm. Så när jag skriver p "password är #{password}" så är den tom. Detta gör att min registrering inte fungerar. Har även försökt att göra felmeddelande då man skriver in bland annat fel lösenord vilket även detta inte fungerar. Har inte riktigt börjat med mitt ER diagram än      
