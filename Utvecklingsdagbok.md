@@ -1,3 +1,12 @@
+## 6 feb 2020
+### Vad har jag gjort idag?
+Nu fungerar både mitt login och registrering och har även gjort min artistlista, har därför lagt in de flesta artister i databasen 
+### Vad har jag haft för problem?
+Har hart problem med att göra min login och ut sida genom att if session[:id] == nil inte fungerade till en början. Har även börjat på min top fem sida och genom att (input type="checkbox" name="#{user['artistid']}" = user["name"] ) för att få boxar man kan klicka in för att välja ut sina top fem artister. 
+### Nästa vecka?
+Fortsätta med artisterna i databasen och min top fem sida.  
+
+
 ## 30 jan 2020
 ### Vad har jag gjort idag?
 Idag har jag gjort färdigt mitt registrerings system men även börjat med ER diagram och lägga in artister i min databas. 
