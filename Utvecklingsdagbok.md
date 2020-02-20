@@ -1,3 +1,9 @@
+## 20 feb 2020
+### Vad har jag gjort idag?
+Idag har jag fortsatt med att göra min top fem lista. Har haft mycket problem den det då det är svårt att med input type="checkbox" name="#{user['artistid']}" = user["name"] att föra med fem olika. Detta gör att jag nog kommer att ändra att man bara kan välja en favorit artist. Har även börjat att lägga in alla vinnarlåtar + artister från 2001-2019 i min databas.
+### Vad har jag haft för problem?
+Har hart problem med checkbox då man enligt internet behöver js för att lösa det.  
+
 ## 6 feb 2020
 ### Vad har jag gjort idag?
 Nu fungerar både mitt login och registrering och har även gjort min artistlista, har därför lagt in de flesta artister i databasen 
