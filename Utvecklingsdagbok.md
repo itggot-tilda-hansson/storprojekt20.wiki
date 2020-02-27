@@ -1,3 +1,11 @@
+## 27 feb 2020
+### Vad har jag gjort idag?
+Idag har jag löst problemet med att man kan trycka in checkbox och att man kan göra sin topfem sida/ sina favorit artister. Detta han ra löst genom att result = params.keys för att se om checkbox är "on" eller "off" för att med params föra vidare artistId till nästa sida med en array med namn på de artister som man har tryckt i. 
+### Vad har jag haft för problem?
+Hade problem mad att när jag skulle skriva ut de artister som man hade tryckt i skrev de ut en hel hach och inte bara namnet. Detta löstes genom att e.first['name'] i each loopen. Har även hart problem att jag skulle vilja lägga en blank rad på topfem sidan men detta fungerar inte så form inte fattar att det är ett form, så vet för tillfället inte hur jag ska lösa detta. Sista problemet är att min vinnar sida inte fungerar och vet inte hur detta ska kunnas lösa. 
+### Nästa vecka?
+Lösa så att vinnar sidan ska fungera.  
+
 ## 20 feb 2020
 ### Vad har jag gjort idag?
 Idag har jag fortsatt med att göra min top fem lista. Har haft mycket problem den det då det är svårt att med input type="checkbox" name="#{user['artistid']}" = user["name"] att föra med fem olika. Detta gör att jag nog kommer att ändra att man bara kan välja en favorit artist. Har även börjat att lägga in alla vinnarlåtar + artister från 2001-2019 i min databas.
