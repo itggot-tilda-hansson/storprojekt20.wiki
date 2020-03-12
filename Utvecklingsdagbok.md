@@ -1,6 +1,14 @@
+## 12 mars 2020
+### Vad har jag gjort idag?
+Idag har jag löst ett av problemen som jag hade förra veckan att lösa vinnar sidan. Detta löstes enkelt genom att bara spara databasen som jag hade glömt att göra. Har även strukturerat upp lite i min databas då jag innan hade en tabell med årets artister och en sida med vinnare, genom att sätta alla dessa i en tabell och sätta där om artisten har vunnit eller inte. Genom att göra detta kan man också göra en relationstabell då en låt kan ha flera artister. 
+### Vad har jag haft för problem?
+Har haft problem med att organisera i min databas då det vid två tillfällen försvann och att jag fick börja skriva om vilket tog lite tid. 
+Nästa vecka?
+Genom feedback ska jag utveckla. Döpa om .slim, Admin, Radera, Många till många med låtarna 
+
 ## 27 feb 2020
 ### Vad har jag gjort idag?
-Idag har jag löst problemet med att man kan trycka in checkbox och att man kan göra sin topfem sida/ sina favorit artister. Detta han ra löst genom att result = params.keys för att se om checkbox är "on" eller "off" för att med params föra vidare artistId till nästa sida med en array med namn på de artister som man har tryckt i. 
+Idag har jag löst problemet med att man kan trycka in checkbox och att man kan göra sin topfem sida/ sina favorit artister. Detta han jag löst genom att result = params.keys för att se om checkbox är "on" eller "off" för att med params föra vidare artistId till nästa sida med en array med namn på de artister som man har tryckt i. 
 ### Vad har jag haft för problem?
 Hade problem mad att när jag skulle skriva ut de artister som man hade tryckt i skrev de ut en hel hach och inte bara namnet. Detta löstes genom att e.first['name'] i each loopen. Har även hart problem att jag skulle vilja lägga en blank rad på topfem sidan men detta fungerar inte så form inte fattar att det är ett form, så vet för tillfället inte hur jag ska lösa detta. Sista problemet är att min vinnar sida inte fungerar och vet inte hur detta ska kunnas lösa. 
 ### Nästa vecka?
