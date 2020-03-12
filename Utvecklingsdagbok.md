@@ -3,7 +3,7 @@
 Idag har jag löst ett av problemen som jag hade förra veckan att lösa vinnar sidan. Detta löstes enkelt genom att bara spara databasen som jag hade glömt att göra. Har även strukturerat upp lite i min databas då jag innan hade en tabell med årets artister och en sida med vinnare, genom att sätta alla dessa i en tabell och sätta där om artisten har vunnit eller inte. Genom att göra detta kan man också göra en relationstabell då en låt kan ha flera artister. 
 ### Vad har jag haft för problem?
 Har haft problem med att organisera i min databas då det vid två tillfällen försvann och att jag fick börja skriva om vilket tog lite tid. 
-Nästa vecka?
+### Nästa vecka?
 Genom feedback ska jag utveckla. Döpa om .slim, Admin, Radera, Många till många med låtarna 
 
 ## 27 feb 2020
