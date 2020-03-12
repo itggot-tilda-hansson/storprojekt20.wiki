@@ -4,7 +4,7 @@ Idag har jag löst ett av problemen som jag hade förra veckan att lösa vinnar 
 ### Vad har jag haft för problem?
 Har haft problem med att organisera i min databas då det vid två tillfällen försvann och att jag fick börja skriva om vilket tog lite tid. 
 ### Nästa vecka?
-Genom feedback ska jag utveckla. Döpa om .slim, Admin, Radera, Många till många med låtarna 
+Genom feedback ska jag utveckla. Döpa om .slim, Admin, Radera, Många till många med låtarna, utveckla ER 
 
 ## 27 feb 2020
 ### Vad har jag gjort idag?
