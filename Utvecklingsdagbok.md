@@ -1,3 +1,11 @@
+## 2 april 2020
+### Vad har jag gjort idag?
+Idag har jag bland annat tittat närmare på restful routes och efter detta ändrat namn på några av mina slim sidor, till exempel har jag ändrat namnet på min top fem till favorit artister då jag valde att inte bara göra top fem. Har även gjort ett ER diagram och börjar att skapa en model.rb
+### Vad har jag haft för problem?
+Är osäker på om jag har gjort rätt vid mitt ER diagram och också att hur man gör vid model.rb för att få det att fungera.
+### Nästa vecka?
+Fortsätta med att försöka överföra SQL kod från app.rb till model.rb och få detta fungera.   
+
 ## 19 mars 2020
 ### Vad har jag gjort idag?
 Idag har jag försökt att göra att man kan ta bort artister från sina favoritartister.
