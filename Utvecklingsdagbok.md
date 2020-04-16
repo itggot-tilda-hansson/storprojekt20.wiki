@@ -1,3 +1,11 @@
+## 16 april 2020
+### Vad har jag gjort idag?
+Börjat på yardoc men också överfört SQL kod från app.rb till model.rb. Men även löst lite små problem så so att när man till exempel ska söka på den artist och den inte finns i databasen har jag idag fixat att man får ett felmeddelande.
+## Vad har jag haft för problem?
+Har haft problem med lita av överföringen av SQL kod då jag inte får det att fungera vid en lopp vilket jag använder på två ställen. Har även haft problem med yardoc då jag har installerat men kommandotolken säger att jag inte har gjort det. 
+### Nästa vecka?
+Fixa yardoc, små problem och försöka fixa mina loppar till mobel.rb.
+
 ## 2 april 2020
 ### Vad har jag gjort idag?
 Idag har jag bland annat tittat närmare på restful routes och efter detta ändrat namn på några av mina slim sidor, till exempel har jag ändrat namnet på min top fem till favorit artister då jag valde att inte bara göra top fem. Har även gjort ett ER diagram och börjar att skapa en model.rb
