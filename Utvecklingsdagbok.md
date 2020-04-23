@@ -1,3 +1,9 @@
+## 23 april 2020
+### Vad har jag gjort idag?
+Idag har jag fixat problemet jag hade förra vecken med yardoc, vet inte va problemet var men nu fungerar det så att jag är nöjd. Har även fixat lite små problem så som password men även försökt att göra en before do vilket jag inte riktigt fick fungerande. Till sist spelade jag in en film på sidan och dess funktioner till inlämningen. 
+### Vad har jag haft för problem?
+before do blocket och loppar i model.rb
+
 ## 16 april 2020
 ### Vad har jag gjort idag?
 Börjat på yardoc men också överfört SQL kod från app.rb till model.rb. Men även löst lite små problem så so att när man till exempel ska söka på den artist och den inte finns i databasen har jag idag fixat att man får ett felmeddelande.
@@ -5,6 +11,8 @@ Börjat på yardoc men också överfört SQL kod från app.rb till model.rb. Men
 Har haft problem med lita av överföringen av SQL kod då jag inte får det att fungera vid en lopp vilket jag använder på två ställen. Har även haft problem med yardoc då jag har installerat men kommandotolken säger att jag inte har gjort det. 
 ### Nästa vecka?
 Fixa yardoc, små problem och försöka fixa mina loppar till mobel.rb.
+### Nästa vecka? 
+Inlämning söndag, komplettering/fixa små saker. 
 
 ## 2 april 2020
 ### Vad har jag gjort idag?
